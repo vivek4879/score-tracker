@@ -1,0 +1,52 @@
+<html>
+  <head>
+    <link
+      href="https://fonts.cdnfonts.com/css/cursed-timer-ulil"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="container-1">
+        <div>
+          <h3>HOME</h3>
+        </div>
+        <div>
+          <h3>GUEST</h3>
+        </div>
+      </div>
+      <div class="container-1">
+        <div>
+          <h3 class="container-2" id="home">0</h3>
+        </div>
+        <div>
+          <h3 class="container-2" id="guest">0</h3>
+        </div>
+      </div>
+      <div class="add-buttons-row"">
+        <div >
+          <div class="add-buttons">
+            <h3 class="container-3" onclick="increment1('home'); setLeader()">+1</h3>
+            <h3 class="container-3" onclick="increment2('home'); setLeader()">+2</h3>
+            <h3 class="container-3" onclick="increment3('home'); setLeader()">+3</h3>
+          </div>
+        </div>
+        <div class="add-buttons-row">
+          <div class="add-buttons">
+            <h3 class="container-3" onclick="increment1('guest'); setLeader()">+1</h3>
+            <h3 class="container-3" onclick="increment2('guest'); setLeader()">+2</h3>
+            <h3 class="container-3" onclick="increment3('guest'); setLeader()">+3</h3>
+          </div>
+        </div>
+      </div>
+      <div class="new-game-buttons-row">
+        <div class="new-game-buttons">
+            <h3 class="container-1" onclick="newGame()">New Game</h3>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  background-color: black;
+}
+
+.container {
+  display: flex-column;
+  justify-content: center;
+  align-items: top;
+  background-color: #1b244a;
+  border-radius: 10px;
+  border: 10px solid white;
+  margin: 0 auto;
+  width: 600;
+  height: 400;
+  opacity: 1;
+}
+
+.container-2 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 5px;
+  background-color: black;
+  width: 150;
+  height: 150;
+  font-family: Cursed Timer ULiL;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 90px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #F94F6D;
+  margin: 0;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.container-3 {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  size: auto;
+  border-radius: 5px;
+  border: 1px solid #9AABD8;
+  width: 15;
+  height: 15;
+  font-family: Cursed Timer ULiL;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #9AABD8;
+  margin: 0;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-right: 20px;
+}
+
+.buttons-row {
+  display: flex;
+  justify-content: flex-between;
+
+}
+.add-buttons {
+  display: flex;
+  justify-content: space-around;
+  align-content: flex-start;
+  align-items: start;
+  gap: 10px;
+  height: 10px;
+  width: 10px;
+  margin-right:auto;
+  margin-top: 20px;
+  margin-left: -80px;
+}
+.new-game-buttons {
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+  align-content: flex-start;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.new-game-buttons .container-1 {
+  font-size: 20px;
+}
+.container-1 {
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+  align-content: flex-start;
+  font-size: 40px;
+}
+
+.container-1 .container-2 {
+  font-size: 100px;
+
+}
+
+
+.add-buttons-row {
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+  align-content: flex-start;
+
+}
+
+h3 {
+  color: white;
+  font-family: Verdana;
+  font-weight: 700;
+  font-style: Bold;
+
+  line-height: 35.89px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+
+.highlight {
+  background-color: neon-green;
+  color:#39ff14;
+}
